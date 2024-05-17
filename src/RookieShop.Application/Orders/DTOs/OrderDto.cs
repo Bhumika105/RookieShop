@@ -16,4 +16,4 @@ public sealed record OrderDto(
     decimal TotalPrice,
     CustomerId CustomerId,
     OrderStatus OrderStatus,
-    IEnumerable<OrderItemsDto> OrderItems);
+    IEnumerable<OrderItemDto> OrderItems);
