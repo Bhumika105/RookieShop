@@ -34,7 +34,7 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 235, DateTimeKind.Utc).AddTicks(1469))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 395, DateTimeKind.Utc).AddTicks(6063))
                         .HasColumnName("created_date");
 
                     b.Property<string>("Description")
@@ -52,14 +52,14 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime?>("UpdateDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 236, DateTimeKind.Utc).AddTicks(4175))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 396, DateTimeKind.Utc).AddTicks(8707))
                         .HasColumnName("update_date");
 
                     b.Property<Guid>("Version")
                         .IsConcurrencyToken()
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
-                        .HasDefaultValue(new Guid("5ae072f4-2894-473b-8bd3-33e23a72415e"))
+                        .HasDefaultValue(new Guid("d8ad0b46-91b5-43c2-bf26-b22a4c5a1165"))
                         .HasColumnName("version");
 
                     b.HasKey("Id")
@@ -70,59 +70,59 @@ namespace RookieShop.Persistence.Migrations
                     b.HasData(
                         new
                         {
-                            Id = new Guid("5ffd88a8-a02c-49d9-9088-f58488fa544a"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(6967),
+                            Id = new Guid("f12dfb9b-1b6c-4302-8906-a0f262e6f280"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(6411),
                             Description = "A book is a medium for recording information in the form of writing or images, typically composed of many pages bound together and protected by a cover.",
                             Name = "Book",
-                            Version = new Guid("ec224a40-dd38-423c-9ab1-cc153f634fa9")
+                            Version = new Guid("cee31f65-eea0-45ef-bc0a-dace974996b3")
                         },
                         new
                         {
-                            Id = new Guid("50436dab-1c7a-4373-968f-4b19d880fca0"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(7790),
+                            Id = new Guid("f82e6f32-6e3c-4596-bd8b-19866a04eae2"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(7179),
                             Description = "Clothes are items worn on the body. They are typically made of fabrics or textiles but over time have included garments made from animal skin or other thin sheets of materials put together.",
                             Name = "Clothes",
-                            Version = new Guid("9791118c-63bc-4310-81b2-df92c8b27f09")
+                            Version = new Guid("58cfacb7-c221-4b64-89d4-f017d9fc29fa")
                         },
                         new
                         {
-                            Id = new Guid("61227d05-8f2d-47aa-9cd0-41ad0c71c33d"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(7843),
+                            Id = new Guid("1b1637d7-9177-4ba9-bac5-cc297973098f"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(7229),
                             Description = "Electronics comprises the physics, engineering, technology and applications that deal with the emission, flow and control of electrons in vacuum and matter.",
                             Name = "Electronics",
-                            Version = new Guid("3718a19b-df67-47fb-976a-40f760be13c8")
+                            Version = new Guid("09083972-1d9b-4692-a65b-0cac146d920c")
                         },
                         new
                         {
-                            Id = new Guid("2facad51-f7e0-4b61-b905-9e364c756ea1"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(7859),
+                            Id = new Guid("a6a2065d-df2a-42e7-a0f8-a26be4d4c7ad"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(7232),
                             Description = "Furniture refers to movable objects intended to support various human activities such as seating, eating, and sleeping.",
                             Name = "Furniture",
-                            Version = new Guid("4308f421-49c8-4a3a-a77d-b4b574ab6c21")
+                            Version = new Guid("dddd0a97-de43-442e-b288-5177c823973e")
                         },
                         new
                         {
-                            Id = new Guid("1b0fe880-82f2-4dad-b2cf-3ed268c990c9"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(7861),
+                            Id = new Guid("f7285e91-9076-423e-98e9-30d7138ac72e"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(7238),
                             Description = "Jewellery consists of small decorative items worn for personal adornment, such as brooches, rings, necklaces, earrings, pendants, bracelets, and cuff-links.",
                             Name = "Jewelry",
-                            Version = new Guid("8ca0ad1a-ddd9-4d87-ada6-57fe02b84e6c")
+                            Version = new Guid("46fdf615-ebd0-44d9-93b4-c664c47c7c00")
                         },
                         new
                         {
-                            Id = new Guid("75b12d43-3217-4747-a2d0-64a3e556b961"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(7867),
+                            Id = new Guid("5bd7ae95-4ea7-4d61-a6fb-da2442383dd5"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(7243),
                             Description = "A shoe is an item of footwear intended to protect and comfort the human foot. Shoes",
                             Name = "Shoes",
-                            Version = new Guid("debfeed3-d8d6-404b-9744-d603116701b1")
+                            Version = new Guid("48990606-4993-49c7-8151-cd7afd8487ca")
                         },
                         new
                         {
-                            Id = new Guid("d9328b75-687c-4e11-b29e-cfcb6e803c2c"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 245, DateTimeKind.Utc).AddTicks(7869),
+                            Id = new Guid("6d8df0fe-b0f9-4523-9f2b-d194dfca61e3"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 405, DateTimeKind.Utc).AddTicks(7245),
                             Description = "Sport includes all forms of competitive physical activity or games which, through casual or organized participation, at least in part aim to use, maintain or improve physical ability and skills while providing enjoyment to participants, and in some cases, entertainment for spectators.",
                             Name = "Sport",
-                            Version = new Guid("3c1a1a94-b6fc-44f2-a1a0-3aaa26a4cbd0")
+                            Version = new Guid("2abb2a0a-f27b-4a63-9f0f-c90a30a1dc2c")
                         });
                 });
 
@@ -141,7 +141,7 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 246, DateTimeKind.Utc).AddTicks(3350))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 406, DateTimeKind.Utc).AddTicks(2411))
                         .HasColumnName("created_date");
 
                     b.Property<string>("Email")
@@ -173,14 +173,14 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime?>("UpdateDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 246, DateTimeKind.Utc).AddTicks(4029))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 406, DateTimeKind.Utc).AddTicks(2918))
                         .HasColumnName("update_date");
 
                     b.Property<Guid>("Version")
                         .IsConcurrencyToken()
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
-                        .HasDefaultValue(new Guid("3ff89c10-016d-44d0-84b3-28e18873f45e"))
+                        .HasDefaultValue(new Guid("46a006ad-98ee-4a7a-97e9-53f0d5896cfd"))
                         .HasColumnName("version");
 
                     b.HasKey("Id")
@@ -191,71 +191,71 @@ namespace RookieShop.Persistence.Migrations
                     b.HasData(
                         new
                         {
-                            Id = new Guid("9b158899-216f-443a-b961-5f4213f7269b"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 248, DateTimeKind.Utc).AddTicks(2662),
+                            Id = new Guid("c2882e2a-02d4-4f5d-be12-8d7ac20416d2"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 407, DateTimeKind.Utc).AddTicks(7528),
                             Email = "john.doe@gmail.com",
                             Gender = (byte)1,
                             IsDeleted = false,
                             Name = "John Doe",
                             Phone = "0123456789",
-                            Version = new Guid("bb408220-a446-4e32-b649-e5592981836c")
+                            Version = new Guid("9e1da07a-2629-4cb0-aa81-a06cc1c6c9aa")
                         },
                         new
                         {
-                            Id = new Guid("3b53f8c3-a7c4-4830-82ae-bb06e198e1f0"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 248, DateTimeKind.Utc).AddTicks(3447),
+                            Id = new Guid("d7884ac0-e821-4af9-8f72-3e0afed1bbf4"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 407, DateTimeKind.Utc).AddTicks(8244),
                             Email = "william.smith@gmail.com",
                             Gender = (byte)1,
                             IsDeleted = false,
                             Name = "William Smith",
                             Phone = "0123456789",
-                            Version = new Guid("9fe55392-407d-46c1-a668-370cc6a2a859")
+                            Version = new Guid("5bd9e3e5-7ba7-4b19-b582-792a82f6afd6")
                         },
                         new
                         {
-                            Id = new Guid("fe6986eb-208f-42b9-8b7b-553afe2c125f"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 248, DateTimeKind.Utc).AddTicks(3711),
+                            Id = new Guid("6e97e8e8-739c-4b2c-9249-b22b48655559"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 407, DateTimeKind.Utc).AddTicks(8290),
                             Email = "maria.garcia@gmail.com",
                             Gender = (byte)2,
                             IsDeleted = false,
                             Name = "Maria Garcia",
                             Phone = "0123456789",
-                            Version = new Guid("721ccb6e-4d28-4216-b8c3-a75536916728")
+                            Version = new Guid("f86dbf90-30d8-4c36-8d0a-2cfd1f3b6b87")
                         },
                         new
                         {
-                            Id = new Guid("adbebe75-3aed-42ee-b08e-f64981f10ddc"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 248, DateTimeKind.Utc).AddTicks(3719),
+                            Id = new Guid("4a5f48a8-f1ab-4f34-85f9-41e510c4e9a7"),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 407, DateTimeKind.Utc).AddTicks(8293),
                             Email = "anna.johnson@gmail.com",
                             Gender = (byte)2,
                             IsDeleted = false,
                             Name = "Anna Johnson",
                             Phone = "0123456789",
-                            Version = new Guid("95cce9a6-8069-4654-9458-829efee23154")
+                            Version = new Guid("1f742d0f-221f-4bc3-9871-a97f09050b96")
                         },
                         new
                         {
-                            Id = new Guid("c8f6195d-e70c-4806-b873-ed9d40973982"),
+                            Id = new Guid("bc345864-d99e-4e4e-b109-c35fda184aff"),
                             AccountId = new Guid("7055bbfe-25c6-4b33-98cd-fc2b9fb4bb1a"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 248, DateTimeKind.Utc).AddTicks(3722),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 407, DateTimeKind.Utc).AddTicks(8296),
                             Email = "nguyenxuannhan407@gmail.com",
                             Gender = (byte)1,
                             IsDeleted = false,
                             Name = "Nhan Nguyen",
                             Phone = "0123456789",
-                            Version = new Guid("f570833e-dd29-49fc-a3f7-19f27a081c43")
+                            Version = new Guid("e72f8a8e-b1cc-489c-a8dc-479a5c81758c")
                         },
                         new
                         {
-                            Id = new Guid("7fc6f693-5012-4019-af59-25261473a7a7"),
+                            Id = new Guid("a95bea87-1260-4b4b-ad79-31ad1d9979d2"),
                             AccountId = new Guid("e5255692-c91f-43ba-937c-059895fd67a2"),
-                            CreatedDate = new DateTime(2024, 5, 15, 17, 50, 20, 248, DateTimeKind.Utc).AddTicks(4119),
+                            CreatedDate = new DateTime(2024, 5, 21, 15, 23, 20, 407, DateTimeKind.Utc).AddTicks(8493),
                             Email = "nguyenxuannhan.dev@gmail.com",
                             Gender = (byte)1,
                             IsDeleted = false,
                             Name = "Fox Min Chan",
                             Phone = "0123456789",
-                            Version = new Guid("d75f50d2-1722-4f35-9973-20146f9aaef0")
+                            Version = new Guid("638c87b6-0bf0-4fb1-9505-580029f6679f")
                         });
                 });
 
@@ -276,7 +276,7 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 249, DateTimeKind.Utc).AddTicks(4153))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 408, DateTimeKind.Utc).AddTicks(6794))
                         .HasColumnName("created_date");
 
                     b.Property<Guid?>("CustomerId")
@@ -294,14 +294,14 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime?>("UpdateDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 249, DateTimeKind.Utc).AddTicks(4752))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 408, DateTimeKind.Utc).AddTicks(7332))
                         .HasColumnName("update_date");
 
                     b.Property<Guid>("Version")
                         .IsConcurrencyToken()
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
-                        .HasDefaultValue(new Guid("f72341f8-0bcf-4981-9673-4fe41091ee9c"))
+                        .HasDefaultValue(new Guid("e534c3f5-92fc-4991-b667-b5443f662c1c"))
                         .HasColumnName("version");
 
                     b.HasKey("Id")
@@ -327,7 +327,7 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 255, DateTimeKind.Utc).AddTicks(5679))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 414, DateTimeKind.Utc).AddTicks(2442))
                         .HasColumnName("created_date");
 
                     b.Property<Guid>("CustomerId")
@@ -345,14 +345,14 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime?>("UpdateDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 255, DateTimeKind.Utc).AddTicks(6347))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 414, DateTimeKind.Utc).AddTicks(2969))
                         .HasColumnName("update_date");
 
                     b.Property<Guid>("Version")
                         .IsConcurrencyToken()
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
-                        .HasDefaultValue(new Guid("06d257b6-d97c-4188-94e9-8147558582b0"))
+                        .HasDefaultValue(new Guid("6b1007d2-1ef8-4cf6-9d0c-fb836ce6631c"))
                         .HasColumnName("version");
 
                     b.HasKey("Id")
@@ -377,7 +377,7 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 274, DateTimeKind.Utc).AddTicks(1455))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 431, DateTimeKind.Utc).AddTicks(9255))
                         .HasColumnName("created_date");
 
                     b.Property<decimal>("Price")
@@ -391,14 +391,14 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime?>("UpdateDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 274, DateTimeKind.Utc).AddTicks(1978))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 431, DateTimeKind.Utc).AddTicks(9719))
                         .HasColumnName("update_date");
 
                     b.Property<Guid>("Version")
                         .IsConcurrencyToken()
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
-                        .HasDefaultValue(new Guid("4a763110-16c7-4eb8-861e-405871622619"))
+                        .HasDefaultValue(new Guid("ff9b63a8-8ab1-46c5-87b9-1caadac55d54"))
                         .HasColumnName("version");
 
                     b.HasKey("OrderId", "ProductId")
@@ -418,6 +418,12 @@ namespace RookieShop.Persistence.Migrations
                         .HasColumnName("id")
                         .HasDefaultValueSql("uuid_generate_v4()");
 
+                    b.Property<double>("AverageRating")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("double precision")
+                        .HasDefaultValue(0.0)
+                        .HasColumnName("average_rating");
+
                     b.Property<Guid?>("CategoryId")
                         .HasColumnType("uuid")
                         .HasColumnName("category_id");
@@ -425,7 +431,7 @@ namespace RookieShop.Persistence.Migrations
                     b.Property<DateTime>("CreatedDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 277, DateTimeKind.Utc).AddTicks(193))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 434, DateTimeKind.Utc).AddTicks(5000))
                         .HasColumnName("created_date");
 
                     b.Property<string>("Description")
@@ -459,17 +465,23 @@ namespace RookieShop.Persistence.Migrations
                         .HasColumnType("smallint")
                         .HasColumnName("status");
 
+                    b.Property<int>("TotalReviews")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasDefaultValue(0)
+                        .HasColumnName("total_reviews");
+
                     b.Property<DateTime?>("UpdateDate")
                         .ValueGeneratedOnAdd()
                         .HasColumnType("timestamp with time zone")
-                        .HasDefaultValue(new DateTime(2024, 5, 15, 17, 50, 20, 277, DateTimeKind.Utc).AddTicks(1034))
+                        .HasDefaultValue(new DateTime(2024, 5, 21, 15, 23, 20, 434, DateTimeKind.Utc).AddTicks(5522))
                         .HasColumnName("update_date");
 
                     b.Property<Guid>("Version")
                         .IsConcurrencyToken()
                         .ValueGeneratedOnAdd()
                         .HasColumnType("uuid")
-                        .HasDefaultValue(new Guid("79f84530-e1ae-4942-a178-c36a7fc53326"))
+                        .HasDefaultValue(new Guid("e36e46d5-b90e-4829-a5c6-8cd4e504ec63"))
                         .HasColumnName("version");
 
                     b.HasKey("Id")
