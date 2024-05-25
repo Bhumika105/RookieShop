@@ -2630,10 +2630,6 @@ video {
     margin-top: 1rem;
   }
 
-  .lg\:block {
-    display: block;
-  }
-
   .lg\:grid {
     display: grid;
   }
