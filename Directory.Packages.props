@@ -25,7 +25,7 @@
 		<PackageVersion Include="Microsoft.Extensions.Http.Resilience" Version="8.5.0" />
 		<PackageVersion Include="Microsoft.Extensions.ServiceDiscovery" Version="8.0.1" />
 		<!-- Ardalis -->
-		<PackageVersion Include="Ardalis.GuardClauses" Version="4.5.0" />
+		<PackageVersion Include="Ardalis.GuardClauses" Version="5.0.0" />
 		<PackageVersion Include="Ardalis.Result.AspNetCore" Version="9.1.0" />
 		<PackageVersion Include="Ardalis.Specification" Version="8.0.0" />
 		<PackageVersion Include="Ardalis.Specification.EntityFrameworkCore" Version="8.0.0" />
