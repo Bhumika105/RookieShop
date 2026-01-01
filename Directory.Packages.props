@@ -3,7 +3,7 @@
 		<ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
 		<CentralPackageTransitivePinningEnabled>true</CentralPackageTransitivePinningEnabled>
 		<AspnetVersion>8.0.5</AspnetVersion>
-		<ApiVersioningVersion>8.1.0</ApiVersioningVersion>
+		<ApiVersioningVersion>8.1.1</ApiVersioningVersion>
 		<EfVersion>8.0.5</EfVersion>
 		<TestcontainersVersion>3.8.0</TestcontainersVersion>
 		<XabarilVersion>8.0.1</XabarilVersion>
