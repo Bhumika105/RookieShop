@@ -64,7 +64,7 @@
     "next-themes": "^0.3.0",
     "react": "^18",
     "react-day-picker": "^8.10.1",
-    "react-dom": "^18",
+    "react-dom": "^19",
     "react-hook-form": "^7.51.3",
     "react-resizable-panels": "^2.0.18",
     "reflect-metadata": "^0.2.2",
